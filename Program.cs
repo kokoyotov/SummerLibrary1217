@@ -6,8 +6,10 @@
         {
             Book.MyBooks = ReadWrite.ReadBooks();
 
-            
+            //kokotest
             Display.Menu();
+
+            //koko test2
         }
     }
 }
