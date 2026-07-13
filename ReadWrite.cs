@@ -9,9 +9,9 @@ namespace SummerLibrary1217
 {
     public class ReadWrite
     {
-        static string filePath = @"..\..\..\Data\Library.txt";
-        static string filePath2 = "..\\..\\..\\Data\\Library.txt";
-        static string filePath3= "../../../Data/Library.txt";
+        static string filePath = @"..\..\..\Data\Library5.txt";
+        //static string filePath2 = "..\\..\\..\\Data\\Library.txt";
+        //static string filePath3= "../../../Data/Library.txt";
         //Marto experimenti ...
 
         public static List<Book> ReadBooks()
