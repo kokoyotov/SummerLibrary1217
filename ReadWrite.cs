@@ -12,6 +12,7 @@ namespace SummerLibrary1217
         static string filePath = @"..\..\..\Data\Library.txt";
         static string filePath2 = "..\\..\\..\\Data\\Library.txt";
         static string filePath3= "../../../Data/Library.txt";
+        //Marto experimenti ...
 
         public static List<Book> ReadBooks()
         {
