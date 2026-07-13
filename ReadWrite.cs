@@ -9,8 +9,9 @@ namespace SummerLibrary1217
 {
     public class ReadWrite
     {
-        static string filePath = @"..\..\DataLibrary.txt";
-
+        static string filePath = @"..\..\..\Data\Library.txt";
+        static string filePath2 = "..\\..\\..\\Data\\Library.txt";
+        static string filePath3= "../../../Data/Library.txt";
 
         public static List<Book> ReadBooks()
         {
@@ -33,13 +34,13 @@ namespace SummerLibrary1217
 
                 if (parts.Length == 7)
                 {
-                    string id = parts[0];
-                    string title = parts[1];
-                    string author = parts[2];
-                    int year = int.Parse(parts[3]);
-                    string genre = parts[4];
-                    int count = int.Parse(parts[5]);
-                    int avbCounter = int.Parse(parts[6]);
+                    string id = parts[0].Trim();
+                    string title = parts[1].Trim();
+                    string author = parts[2].Trim();
+                    int year = int.Parse(parts[3].Trim());
+                    string genre = parts[4].Trim();
+                    int count = int.Parse(parts[5].Trim());
+                    int avbCounter = int.Parse(parts[6].Trim());
 
                     Book book = new Book(id, title, author, year, genre, count, avbCounter);
                     books.Add(book);
