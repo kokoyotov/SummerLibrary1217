@@ -8,7 +8,7 @@ namespace SummerLibrary1217
 {
     public class Book
     {
-        public static List<Book> MyBooks = new List<Book>();
+        public static List<Book> MyBooks = new List<Book>(); //test directen edit
 
         
         public string ID { get; set; }
